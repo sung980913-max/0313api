@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAPTER & INK | 에디터가 큐레이션한 지식 서재</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div id="toast" class="toast">장바구니에 담겼습니다!</div>
+
+    <div class="search-overlay" id="searchOverlay">
+        <button class="close-search" onclick="toggleSearch()">×</button>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="어떤 영감을 찾고 계신가요?" onkeypress="handleEnter(event)">
+            <button onclick="performSearch()">SEARCH</button>
+        </div>
+    </div>
+
+    <div class="top-bar">
+        <div class="inner">
+            <span>CURATED KNOWLEDGE ARCHIVE</span>
+            <div>
+                <button class="theme-toggle" onclick="toggleTheme()">DARK MODE</button>
+                <a style="margin-left: 15px;" onclick="showToast('로그인 페이지 준비 중입니다.')">LOGIN</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-inner">
+            <ul class="gnb">
+                <li><a href="list.html?category=editorial">에디토리얼</a></li>
+                <li><a href="list.html?category=new">새로 들어온 책</a></li>
+                <li><a href="list.html?category=domestic">국내도서</a></li>
+            </ul>
+            <a href="index.html" class="logo">CHAPTER <span>&</span> INK</a>
+            <div class="header-right">
+                <button class="search-trigger" onclick="toggleSearch()">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <a href="cart.html" style="position:relative;">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span id="cartCount" style="position:absolute; top:-8px; right:-8px; background:var(--accent); color:#fff; font-size:10px; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero" id="hero-banner">
+        <div class="slide slide-1 active">
+            <div class="hero-text">
+                <h2>Turn the Chapter, Flow the Ink</h2>
+                <p>새로운 챕터를 펼치고, 생각의 잉크를 흐르게 하세요.</p>
+            </div>
+        </div>
+        <div class="slide slide-2">
+            <div class="hero-text">
+                <h2>Design the Logic, Fill the Ink</h2>
+                <p>견고하게 생각을 설계하고, 빈 페이지를 당신만의 아이디어로 채워 넣으세요.</p>
+            </div>
+        </div>
+        <div class="slide slide-3">
+            <div class="hero-text">
+                <h2>Read the Mind, Leave the Ink</h2>
+                <p>사람과 세상을 깊이 읽어내고, 당신만의 선명한 기록을 남기세요.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="main-container">
+        <div id="category-top"></div>
+
+        <div class="mid-banner" id="midBanner">
+            <div class="mid-slide mid-slide-1 active">
+                <h2>백스테이지의 기록 : 뮤지션을 위한 서재</h2>
+                <p>베이스 릭부터 뮤직 비즈니스까지, 음악이 업이 되는 순간들</p>
+            </div>
+            <div class="mid-slide mid-slide-2">
+                <h2>내일의 웹을 그리다 : AI & 프론트엔드</h2>
+                <p>성장을 멈추지 않는 예비 개발자를 위한 실전 가이드</p>
+            </div>
+            <div class="mid-slide mid-slide-3">
+                <h2>나만의 템포로 걷는 일상</h2>
+                <p>조용히 마음을 다독여주는 잔잔한 힐링 에세이</p>
+            </div>
+        </div>
+
+        <div id="category-bottom"></div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <div class="f-logo">CHAPTER & INK</div>
+                <p style="margin-bottom: 8px;">서울특별시 마포구 합정동 지식타워 15층</p>
+                <p>영감을 나누고 지식을 연결하는 프리미엄 큐레이션 서재입니다.</p>
+            </div>
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li>고객행복센터: <strong>1588-0000</strong></li>
+                    <li>평일 09:00 ~ 18:00 (주말 휴무)</li>
+                    <li><a href="#">1:1 문의하기</a></li>
+                    <li><a href="#">자주 묻는 질문 (FAQ)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="#">브랜드 스토리</a></li>
+                    <li><a href="#">채용 정보</a></li>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>NEWSLETTER</h4>
+                <p style="margin-bottom: 15px;">가장 먼저 새로운 지식과 트렌드를 메일로 받아보세요.</p>
+                <input type="email" placeholder="이메일 주소를 입력해주세요.">
+                <button onclick="showToast('구독이 완료되었습니다!')">구독하기</button>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright ⓒ CHAPTER & INK All rights reserved.</p>
+            <div style="display:flex; gap:15px;">
+                <a href="#">INSTAGRAM</a> | <a href="#">TWITTER</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

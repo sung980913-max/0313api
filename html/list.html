@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>카테고리 도서 | CHAPTER & INK</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div id="toast" class="toast">알림창</div>
+    <header>
+        <div class="header-inner">
+            <ul class="gnb">
+                <li><a href="list.html?category=editorial" id="nav-editorial">에디토리얼</a></li>
+                <li><a href="list.html?category=new" id="nav-new">새로 들어온 책</a></li>
+                <li><a href="list.html?category=domestic" id="nav-domestic">국내도서</a></li>
+            </ul>
+            <a href="index.html" class="logo">CHAPTER <span>&</span> INK</a>
+            <div class="header-right"><a href="cart.html">🛒 <span id="cartCount">0</span></a></div>
+        </div>
+    </header>
+
+    <div class="page-hero">
+        <h2 id="pageTitle">도서 목록</h2>
+    </div>
+    
+
+    <div class="container">
+        <div class="book-list" id="list-container">
+            <div id="loading">로딩 중...</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <div class="f-logo">CHAPTER & INK</div>
+                <p style="margin-bottom: 8px;">서울특별시 마포구 합정동 지식타워 15층</p>
+                <p>영감을 나누고 지식을 연결하는 프리미엄 큐레이션 서재입니다.</p>
+            </div>
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li>고객행복센터: <strong>1588-0000</strong></li>
+                    <li>평일 09:00 ~ 18:00 (주말 휴무)</li>
+                    <li><a href="#">1:1 문의하기</a></li>
+                    <li><a href="#">자주 묻는 질문 (FAQ)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="#">브랜드 스토리</a></li>
+                    <li><a href="#">채용 정보</a></li>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보처리방침</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>NEWSLETTER</h4>
+                <p style="margin-bottom: 15px;">가장 먼저 새로운 지식과 트렌드를 메일로 받아보세요.</p>
+                <input type="email" placeholder="이메일 주소를 입력해주세요.">
+                <button onclick="showToast('구독이 완료되었습니다!')">구독하기</button>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright ⓒ CHAPTER & INK All rights reserved.</p>
+            <div style="display:flex; gap:15px;">
+                <a href="#">INSTAGRAM</a> | <a href="#">TWITTER</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+    
+</body>
+</html>
